@@ -1,8 +1,8 @@
 # Ranking API
 ## Table of Contents
-* [Querying](https://github.com/seanypos/Ranking_B/wiki/_new#querying)
-* [Indexing](https://github.com/seanypos/Ranking_B/wiki/_new#indexing)
-* [Link Analysis](https://github.com/seanypos/Ranking_B/wiki/_new#link-analysis)
+* [Querying](https://github.com/seanypos/Ranking_B/wiki/Ranking-API#querying)
+* [Indexing](https://github.com/seanypos/Ranking_B/wiki/Ranking-API#indexing)
+* [Link Analysis](https://github.com/seanypos/Ranking_B/wiki/Ranking-API#link-analysis)
 
 ## Querying
 ### /ranking **POST**
